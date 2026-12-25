@@ -1,7 +1,7 @@
 公告-yuanzl77,#genre#
 央视频道,#genre#
 广东频道,#genre#
-广州综合,https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=439b0fd2cf766b363c93a59cbcbe1370&txTime=18d00acf488$LR—IPV4 【1280x720 2Mbps】
+广州综合,https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=f0147ae6453a80f5989f382368b72aad&txTime=18d00acf487$LR—IPV4 【1280x720 2Mbps】
 卫视频道,#genre#
 港·澳·台,#genre#
 少儿频道,#genre#
